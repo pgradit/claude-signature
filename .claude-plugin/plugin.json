@@ -1,0 +1,13 @@
+{
+  "name": "signature-decision-copier-coller",
+  "displayName": "Signature de décision par copier-coller",
+  "version": "1.0.0",
+  "description": "Claude propose des décisions numérotées ; l'humain les entérine en collant un bloc de signature (nom, date, canal, amendements). Journal des décisions et résumé mensuel tenus sans aucun outil.",
+  "author": {
+    "name": "Pierre Gradit"
+  },
+  "homepage": "https://github.com/pgradit/claude-signature",
+  "repository": "https://github.com/pgradit/claude-signature",
+  "license": "MIT",
+  "keywords": ["décision", "gouvernance", "traçabilité", "contrôle humain", "journal des décisions", "DAF"]
+}

@@ -26,7 +26,7 @@ Le plugin contient un seul skill (`skills/signature-decision-copier-coller/SKILL
 Depuis le répertoire de plugins de Claude, ou dans Claude Code :
 
 ```
-claude plugin marketplace add pgradit/signature-decision-copier-coller
+claude plugin marketplace add pgradit/claude-signature
 claude plugin install signature-decision-copier-coller@pgradit-plugins
 ```
 
