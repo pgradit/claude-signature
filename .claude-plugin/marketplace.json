@@ -1,0 +1,13 @@
+{
+  "name": "pgradit-plugins",
+  "owner": {
+    "name": "Pierre Gradit"
+  },
+  "description": "Plugins de Pierre Gradit pour le contrôle humain des décisions préparées par Claude.",
+  "plugins": [
+    {
+      "name": "signature-decision-copier-coller",
+      "source": "./"
+    }
+  ]
+}
