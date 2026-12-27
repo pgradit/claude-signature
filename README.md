@@ -21,15 +21,6 @@ Claude met alors à jour le compte rendu et ajoute une ligne au journal des déc
 
 Le plugin contient un seul skill (`skills/signature-decision-copier-coller/SKILL.md`), composé uniquement d'instructions en texte. Il n'exécute aucun script, n'appelle aucun service externe et n'envoie aucune donnée hors de la conversation. Les seuls fichiers qu'il fait écrire à Claude sont `journal-des-decisions.md` et `resume-situation-mensuel.html`, dans l'espace de travail de l'utilisateur.
 
-## Installation
-
-Depuis le répertoire de plugins de Claude, ou dans Claude Code :
-
-```
-claude plugin marketplace add pgradit/claude-signature
-claude plugin install signature-decision-copier-coller@pgradit-plugins
-```
-
 ## In English
 
 Claude proposes numbered decisions; a human decision-maker ratifies each one by pasting a standard signature block (name, date, channel, amendments). Claude then updates the meeting notes and an append-only decision log, and can produce a monthly summary for the CFO. No tooling required: copy-paste is the signature.
