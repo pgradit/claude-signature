@@ -9,5 +9,6 @@
   "homepage": "https://github.com/pgradit/claude-signature",
   "repository": "https://github.com/pgradit/claude-signature",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["décision", "gouvernance", "traçabilité", "contrôle humain", "journal des décisions", "DAF"]
 }
